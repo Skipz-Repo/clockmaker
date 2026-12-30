@@ -1,7 +1,7 @@
-# The Clockmaker's Last Commission
+# Three co-op escape rooms for the browser
 
-The playable build of a co-op escape room for the browser: https://skipz-repo.github.io/clockmaker/
+- The Clockmaker's Last Commission: https://skipz-repo.github.io/clockmaker/
+- The Baker's Dozen: https://skipz-repo.github.io/clockmaker/bakery/
+- The Midsummer Carousel: https://skipz-repo.github.io/clockmaker/zoo/
 
-Its sequel, The Baker's Dozen, is being built and can be tried in plain shapes: https://skipz-repo.github.io/clockmaker/bakery/
-
-These files are generated. The source is kept in a private repository.
+One to four players, with live voice and an hour on the clock. These files are generated. The source is kept in a private repository.
